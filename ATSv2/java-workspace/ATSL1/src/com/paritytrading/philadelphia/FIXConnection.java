@@ -595,10 +595,10 @@ public class FIXConnection implements Closeable {
                 break;
             default:
                 downstream.message(message);
-                System.out.println("APP T35=> "+(Character.toString(msgType.byteAt(0))));
+                 System.out.println("APP T35=> "+(Character.toString((char)msgType.byteAt(0))));
                 break;
             }
-           	downstream.log_message_in(msgSeqNum,strMsg,msgType.byteAt(0));
+             	downstream.log_message_in(msgSeqNum,strMsg,msgType.byteAt(0));
         }
 
         private void handleMsgSeqNum(FIXMessage message, FIXValue msgType, long msgSeqNum) throws IOException {
