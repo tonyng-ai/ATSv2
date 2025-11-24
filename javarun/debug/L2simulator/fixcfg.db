@@ -1,0 +1,20 @@
+provideID = 1
+ProvideName = TP
+serverIP = 127.0.0.1
+serverPort = 4004
+
+providerClass = com.xcompany.fixprovider.IB
+
+BeginString = FIX.4.2
+SenderCompID = gfgroup
+TargetCompID = IB
+#LoginName = 
+#LoginPWD = 
+#StartDay =
+#EndDay =
+StartTime = 07:00:00
+EndTime = 06:58:00
+UseMS = false
+UseGMTStartEnd = false
+AlwaysReset = true
+HeartBeat = 30

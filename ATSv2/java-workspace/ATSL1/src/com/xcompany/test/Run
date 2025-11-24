@@ -1,0 +1,19 @@
+java -cp ./bin com.xcompany.log.LogMain
+
+
+workspaceJ/X/run$ ./fixserver.sh
+
+
+java -cp ./bin com.xcompany.ats.Main
+
+
+
+java -cp ./bin com.xcompany.test.BETest
+
+
+
+java -cp ./bin com.xcompany.fixclient.FixC
+
+
+
+java -cp ./bin com.xcompany.fixserver.FixS .

@@ -1,0 +1,8 @@
+Ticks Pro Fix gateway
+sender_comp_id = "BASIS"
+target_comp_id = "TICKRS"
+host = "13.213.106.249"
+port = 7001
+Account = "BASIS"
+Exchange = "US" or "HK"
+For the symbols, please use exchange code . i.e. "5" for HSBC, "TSLA" for Tesla, "AAPL" for Apple

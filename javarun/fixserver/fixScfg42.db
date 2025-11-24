@@ -1,0 +1,8 @@
+serverPort=4004
+BeginString=FIX.4.2
+SenderCompID=IB
+TargetCompID=direc727
+AlwaysReset=false
+HeartBeat=30
+InSeq=6
+OutSeq=16

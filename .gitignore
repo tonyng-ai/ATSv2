@@ -1,0 +1,58 @@
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+*.class
+
+# Java
+*.jar
+*.war
+*.ear
+*.log
+
+# Build artifacts
+target/
+build/
+out/
+dist/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SVN (just in case)
+.svn/
+*.svn
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Compiled files
+*.d
+*.o
+*.obj
+
+# Archives
+*.rar
+*.zip
+*.tar.gz
+
+# Logs
+*.log
+logs/
+
+# Eclipse workspace metadata
+.metadata/
+eclipse/
+
