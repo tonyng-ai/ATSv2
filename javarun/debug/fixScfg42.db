@@ -1,8 +1,0 @@
-serverPort=4004
-BeginString=FIX.4.2
-SenderCompID=FIXSIM
-TargetCompID=F5Tester
-AlwaysReset=true
-HeartBeat=30
-InSeq=0
-OutSeq=1

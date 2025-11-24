@@ -1,1 +1,0 @@
-D:\jdk-14.0.1\bin\java -cp ..\..\bin com.xcompany.test.BETest

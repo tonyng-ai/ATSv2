@@ -1,21 +1,41 @@
-# Eclipse
+# Eclipse (legacy - removed)
 .classpath
 .project
 .settings/
-bin/
-*.class
+.metadata/
+eclipse/
+
+# VS Code
+.vscode/
+*.code-workspace
 
 # Java
+*.class
 *.jar
 *.war
 *.ear
-*.log
+*.nar
 
 # Build artifacts
+bin/
 target/
 build/
 out/
 dist/
+*.d
+*.o
+*.obj
+
+# Logs
+*.log
+logs/
+*.gz
+
+# Archives (except source archives)
+*.rar
+*.zip
+!*src*.zip
+*.tar.gz
 
 # IDE
 .idea/
@@ -37,22 +57,4 @@ desktop.ini
 *.bak
 *.swp
 *~
-
-# Compiled files
-*.d
-*.o
-*.obj
-
-# Archives
-*.rar
-*.zip
-*.tar.gz
-
-# Logs
-*.log
-logs/
-
-# Eclipse workspace metadata
-.metadata/
-eclipse/
 

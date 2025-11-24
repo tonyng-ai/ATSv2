@@ -1,2 +1,0 @@
-#strategyid, symbolid, accountid, year, month, day, direction, accountname, fixaccount, sym_pos, cur_pos, max_sym_pos, max_curr_pos, minitick, zero, regularPOS, underlying_type, symbol, quantity_rate
-1, 10, 100, 0, 0, 0, 1, testacc, fixacc, 0, 0, 1000,-1000, 0.01, 0, 1, 1, GOOG, 1.0
